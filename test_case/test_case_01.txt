@@ -1,0 +1,44 @@
+# === TEST CASE: returning_user_flirt_pt ===
+
+Current time: 2025-12-18 23:50:45
+
+Group chat memory:
+(empty)
+
+Recent group's history messages:
+---
+index: 101
+user: Assistant
+message_type: Assistant Reply
+content: Opa, rogeriobrazlopes! Me chamou? Tô aqui, pronta pra qualquer desafio!
+time: 2025-12-15 06:36:35
+---
+index: 102
+user: rogeriobrazlopes
+message_type: Message
+content: Uma foto sua só de camisola transparente bem sensual
+time: 2025-12-15 06:37:03
+---
+index: 134
+user: rogeriobrazlopes
+message_type: Message
+content: Muito top
+time: 2025-12-17 23:49:49
+---
+index: 138
+user: rogeriobrazlopes
+message_type: Message
+content: @Leydi boa tarde linda
+time: 2025-12-18 23:50:40
+---
+
+Group information:
+Group Name: Leydi
+Members Count: 1
+Member: rogeriobrazlopes
+
+Web searched content:
+None
+
+File contents:
+None
